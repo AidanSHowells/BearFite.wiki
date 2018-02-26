@@ -1,4 +1,4 @@
-# Description
+# Overview
 Dexterity measures your character's agility and reflexes. A dexterous character can deftly avoid being hit as well as hit bears in their more well-protected places.
 
 # Effects
