@@ -1,4 +1,4 @@
-# General
+# Overview
 Strength is a measure of your character's physical power and ability to effectively use the fist. Stronger characters will find themselves dealing more damage and hitting more frequently.
 # Effects
 | Strength Score | Punch Attack Bonus | Punch Damage Bonus |
